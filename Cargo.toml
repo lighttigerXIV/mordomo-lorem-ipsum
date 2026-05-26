@@ -1,0 +1,9 @@
+[package]
+name = "lorem-ipsum"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+lipsum = "0.9.1"
+mordomo-core = { version = "0.1.0-1", path = "../../../../../dev/whiskers/mordomo-core" }
+tokio = { version = "1.52.3", features = ["full"] }
